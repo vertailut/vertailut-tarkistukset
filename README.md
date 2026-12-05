@@ -1,0 +1,1 @@
+# vertailut-tarkistukset
